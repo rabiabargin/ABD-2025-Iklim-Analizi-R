@@ -1,0 +1,577 @@
+Eyalet,Bolge,Tarih,Ay_No,Ay,Ort_C,Min_C,Max_C
+Alabama,South,2025-01-01,1,Ocak,4.5,-2.1,11.1
+Alabama,South,2025-02-01,2,Şubat,11.6,4.9,18.3
+Alabama,South,2025-03-01,3,Mart,14.7,7.1,22.3
+Alabama,South,2025-04-01,4,Nisan,19.3,12.4,26.2
+Alabama,South,2025-05-01,5,Mayıs,22.2,16.7,27.8
+Alabama,South,2025-06-01,6,Haziran,25.7,20.1,31.4
+Alabama,South,2025-07-01,7,Temmuz,27.8,22.3,33.4
+Alabama,South,2025-08-01,8,Ağustos,25.8,20.4,31.2
+Alabama,South,2025-09-01,9,Eylül,24.3,17.3,31.3
+Alabama,South,2025-10-01,10,Ekim,18.8,12.3,25.3
+Alabama,South,2025-11-01,11,Kasım,13.2,5.7,20.8
+Alabama,South,2025-12-01,12,Aralık,8.9,3,14.9
+Arizona,West,2025-01-01,1,Ocak,4.5,-3.4,12.4
+Arizona,West,2025-02-01,2,Şubat,10.7,2.3,19
+Arizona,West,2025-03-01,3,Mart,11.2,3.3,19
+Arizona,West,2025-04-01,4,Nisan,14.7,6.1,23.3
+Arizona,West,2025-05-01,5,Mayıs,19.6,10.9,28.2
+Arizona,West,2025-06-01,6,Haziran,25.7,16.6,34.7
+Arizona,West,2025-07-01,7,Temmuz,27.4,19.3,35.6
+Arizona,West,2025-08-01,8,Ağustos,27.9,20,35.9
+Arizona,West,2025-09-01,9,Eylül,23.4,16.1,30.7
+Arizona,West,2025-10-01,10,Ekim,17.8,10,25.6
+Arizona,West,2025-11-01,11,Kasım,12.9,5.6,20.2
+Arizona,West,2025-12-01,12,Aralık,10,2.6,17.5
+Arkansas,South,2025-01-01,1,Ocak,2.3,-3.3,7.9
+Arkansas,South,2025-02-01,2,Şubat,6.7,0.9,12.3
+Arkansas,South,2025-03-01,3,Mart,13.9,6.4,21.4
+Arkansas,South,2025-04-01,4,Nisan,17.9,11.7,24.2
+Arkansas,South,2025-05-01,5,Mayıs,20.3,14.9,25.6
+Arkansas,South,2025-06-01,6,Haziran,26,20.7,31.3
+Arkansas,South,2025-07-01,7,Temmuz,28.1,22.6,33.7
+Arkansas,South,2025-08-01,8,Ağustos,26.3,20,32.5
+Arkansas,South,2025-09-01,9,Eylül,23.8,17.1,30.6
+Arkansas,South,2025-10-01,10,Ekim,18.6,12.2,24.8
+Arkansas,South,2025-11-01,11,Kasım,13.1,6.9,19.2
+Arkansas,South,2025-12-01,12,Aralık,7.1,1.7,12.5
+California,West,2025-01-01,1,Ocak,7.2,0.8,13.7
+California,West,2025-02-01,2,Şubat,9.3,3.3,15.2
+California,West,2025-03-01,3,Mart,9.8,3.8,15.9
+California,West,2025-04-01,4,Nisan,13.6,6.5,20.6
+California,West,2025-05-01,5,Mayıs,18.1,10.3,25.8
+California,West,2025-06-01,6,Haziran,22.5,14.2,30.7
+California,West,2025-07-01,7,Temmuz,24,15.8,32.1
+California,West,2025-08-01,8,Ağustos,25.1,16.8,33.3
+California,West,2025-09-01,9,Eylül,21.8,14.8,28.9
+California,West,2025-10-01,10,Ekim,15.6,8.9,22.3
+California,West,2025-11-01,11,Kasım,12.3,6.9,17.8
+California,West,2025-12-01,12,Aralık,9.9,4.8,15.1
+Colorado,West,2025-01-01,1,Ocak,-6.5,-13.4,0.5
+Colorado,West,2025-02-01,2,Şubat,-1.1,-8.3,6.1
+Colorado,West,2025-03-01,3,Mart,4.1,-3.8,12
+Colorado,West,2025-04-01,4,Nisan,6.8,-1.3,14.9
+Colorado,West,2025-05-01,5,Mayıs,11.4,3.6,19.2
+Colorado,West,2025-06-01,6,Haziran,18.1,9.5,26.6
+Colorado,West,2025-07-01,7,Temmuz,20.6,12,29.2
+Colorado,West,2025-08-01,8,Ağustos,19.7,11.4,28.1
+Colorado,West,2025-09-01,9,Eylül,15.2,7.3,23.1
+Colorado,West,2025-10-01,10,Ekim,9.8,1.9,17.6
+Colorado,West,2025-11-01,11,Kasım,4.9,-2.6,12.3
+Colorado,West,2025-12-01,12,Aralık,1.8,-5.3,9
+Connecticut,Northeast,2025-01-01,1,Ocak,-3.2,-7.7,1.2
+Connecticut,Northeast,2025-02-01,2,Şubat,-1.7,-6.1,2.7
+Connecticut,Northeast,2025-03-01,3,Mart,5.2,-0.7,11.1
+Connecticut,Northeast,2025-04-01,4,Nisan,9.7,3.7,15.7
+Connecticut,Northeast,2025-05-01,5,Mayıs,15.1,9.9,20.3
+Connecticut,Northeast,2025-06-01,6,Haziran,20.6,15,26.2
+Connecticut,Northeast,2025-07-01,7,Temmuz,24.1,18.4,29.7
+Connecticut,Northeast,2025-08-01,8,Ağustos,20.3,13.8,26.9
+Connecticut,Northeast,2025-09-01,9,Eylül,18.1,12.1,24.1
+Connecticut,Northeast,2025-10-01,10,Ekim,11.9,6.3,17.5
+Connecticut,Northeast,2025-11-01,11,Kasım,5.2,0.4,9.9
+Connecticut,Northeast,2025-12-01,12,Aralık,-1.9,-6.6,2.9
+Delaware,South,2025-01-01,1,Ocak,-1,-5.6,3.5
+Delaware,South,2025-02-01,2,Şubat,2.9,-2.1,7.9
+Delaware,South,2025-03-01,3,Mart,9.4,2.9,16
+Delaware,South,2025-04-01,4,Nisan,13.6,7.5,19.7
+Delaware,South,2025-05-01,5,Mayıs,18.3,13.2,23.3
+Delaware,South,2025-06-01,6,Haziran,23.8,18.5,29.1
+Delaware,South,2025-07-01,7,Temmuz,26.5,21.4,31.6
+Delaware,South,2025-08-01,8,Ağustos,22.2,16.8,27.7
+Delaware,South,2025-09-01,9,Eylül,20.9,15.8,26.1
+Delaware,South,2025-10-01,10,Ekim,14.5,8.8,20.2
+Delaware,South,2025-11-01,11,Kasım,8.4,2.7,14.1
+Delaware,South,2025-12-01,12,Aralık,1.6,-3.4,6.7
+Florida,South,2025-01-01,1,Ocak,12.1,5.7,18.4
+Florida,South,2025-02-01,2,Şubat,18.8,12.7,24.8
+Florida,South,2025-03-01,3,Mart,18.6,11.6,25.6
+Florida,South,2025-04-01,4,Nisan,22.9,16.3,29.5
+Florida,South,2025-05-01,5,Mayıs,26.2,20.3,32.1
+Florida,South,2025-06-01,6,Haziran,27.8,22.6,33
+Florida,South,2025-07-01,7,Temmuz,28.8,23.6,33.9
+Florida,South,2025-08-01,8,Ağustos,28.4,23.5,33.3
+Florida,South,2025-09-01,9,Eylül,26.7,21.3,32
+Florida,South,2025-10-01,10,Ekim,23.3,17.9,28.8
+Florida,South,2025-11-01,11,Kasım,18.6,11.7,25.5
+Florida,South,2025-12-01,12,Aralık,16.9,10.7,23.2
+Georgia,South,2025-01-01,1,Ocak,5.2,-1.5,11.8
+Georgia,South,2025-02-01,2,Şubat,12.3,5.3,19.2
+Georgia,South,2025-03-01,3,Mart,14.6,6.8,22.4
+Georgia,South,2025-04-01,4,Nisan,19.6,12.4,26.8
+Georgia,South,2025-05-01,5,Mayıs,22.6,16.7,28.4
+Georgia,South,2025-06-01,6,Haziran,26,20.2,31.9
+Georgia,South,2025-07-01,7,Temmuz,28.2,22.3,34.1
+Georgia,South,2025-08-01,8,Ağustos,25.6,20.7,30.5
+Georgia,South,2025-09-01,9,Eylül,23.7,17.1,30.3
+Georgia,South,2025-10-01,10,Ekim,18.2,12.1,24.4
+Georgia,South,2025-11-01,11,Kasım,13.8,5.8,21.8
+Georgia,South,2025-12-01,12,Aralık,9.7,3.2,16.1
+Idaho,West,2025-01-01,1,Ocak,-5.6,-10.7,-0.4
+Idaho,West,2025-02-01,2,Şubat,-3.4,-8.2,1.4
+Idaho,West,2025-03-01,3,Mart,2.4,-3.3,8.1
+Idaho,West,2025-04-01,4,Nisan,5.8,-1.6,13.1
+Idaho,West,2025-05-01,5,Mayıs,11.2,3.6,18.8
+Idaho,West,2025-06-01,6,Haziran,15.8,7.2,24.4
+Idaho,West,2025-07-01,7,Temmuz,19.9,10.8,28.9
+Idaho,West,2025-08-01,8,Ağustos,19.2,10.6,27.8
+Idaho,West,2025-09-01,9,Eylül,15.9,7.4,24.4
+Idaho,West,2025-10-01,10,Ekim,6.6,0.3,12.8
+Idaho,West,2025-11-01,11,Kasım,3.7,-1.4,8.8
+Idaho,West,2025-12-01,12,Aralık,0.7,-3.6,4.9
+Illinois,Midwest,2025-01-01,1,Ocak,-5,-9.9,-0.1
+Illinois,Midwest,2025-02-01,2,Şubat,-1.5,-6.4,3.4
+Illinois,Midwest,2025-03-01,3,Mart,8.7,1.9,15.6
+Illinois,Midwest,2025-04-01,4,Nisan,12.2,5.9,18.4
+Illinois,Midwest,2025-05-01,5,Mayıs,16.6,10.7,22.6
+Illinois,Midwest,2025-06-01,6,Haziran,23.4,17.9,29
+Illinois,Midwest,2025-07-01,7,Temmuz,25.7,20.6,30.9
+Illinois,Midwest,2025-08-01,8,Ağustos,22.8,16.8,28.7
+Illinois,Midwest,2025-09-01,9,Eylül,20.7,13.3,28.1
+Illinois,Midwest,2025-10-01,10,Ekim,15.3,9,21.7
+Illinois,Midwest,2025-11-01,11,Kasım,6.6,1.2,11.9
+Illinois,Midwest,2025-12-01,12,Aralık,-1.2,-6.3,3.8
+Indiana,Midwest,2025-01-01,1,Ocak,-5.2,-9.8,-0.4
+Indiana,Midwest,2025-02-01,2,Şubat,-0.8,-5.6,4
+Indiana,Midwest,2025-03-01,3,Mart,8.1,1.4,14.8
+Indiana,Midwest,2025-04-01,4,Nisan,11.6,5.1,18.1
+Indiana,Midwest,2025-05-01,5,Mayıs,15.9,10.1,21.8
+Indiana,Midwest,2025-06-01,6,Haziran,23,17.2,28.8
+Indiana,Midwest,2025-07-01,7,Temmuz,25.4,19.8,30.9
+Indiana,Midwest,2025-08-01,8,Ağustos,21.9,15.8,28.1
+Indiana,Midwest,2025-09-01,9,Eylül,19.8,12.2,27.3
+Indiana,Midwest,2025-10-01,10,Ekim,14.1,7.4,20.8
+Indiana,Midwest,2025-11-01,11,Kasım,5.8,0.4,11.1
+Indiana,Midwest,2025-12-01,12,Aralık,-0.9,-5.9,4
+Iowa,Midwest,2025-01-01,1,Ocak,-7.3,-13.1,-1.6
+Iowa,Midwest,2025-02-01,2,Şubat,-6.3,-11.8,-0.8
+Iowa,Midwest,2025-03-01,3,Mart,5.9,-1.4,13.2
+Iowa,Midwest,2025-04-01,4,Nisan,9.9,3.4,16.4
+Iowa,Midwest,2025-05-01,5,Mayıs,15.4,8.6,22.1
+Iowa,Midwest,2025-06-01,6,Haziran,22.3,16.3,28.3
+Iowa,Midwest,2025-07-01,7,Temmuz,23.9,18.6,29.2
+Iowa,Midwest,2025-08-01,8,Ağustos,21.5,15.8,27.1
+Iowa,Midwest,2025-09-01,9,Eylül,19.4,12.6,26.2
+Iowa,Midwest,2025-10-01,10,Ekim,13.8,7.7,19.9
+Iowa,Midwest,2025-11-01,11,Kasım,4.2,-1.2,9.7
+Iowa,Midwest,2025-12-01,12,Aralık,-4.7,-9.8,0.5
+Kansas,Midwest,2025-01-01,1,Ocak,-3.5,-9.8,2.8
+Kansas,Midwest,2025-02-01,2,Şubat,-1.4,-8.2,5.4
+Kansas,Midwest,2025-03-01,3,Mart,10.4,1.7,19.1
+Kansas,Midwest,2025-04-01,4,Nisan,13.3,5.9,20.7
+Kansas,Midwest,2025-05-01,5,Mayıs,16.9,9.9,23.9
+Kansas,Midwest,2025-06-01,6,Haziran,23.7,17.1,30.3
+Kansas,Midwest,2025-07-01,7,Temmuz,26.4,19.8,32.9
+Kansas,Midwest,2025-08-01,8,Ağustos,24.4,18.2,30.7
+Kansas,Midwest,2025-09-01,9,Eylül,21.2,14.5,27.9
+Kansas,Midwest,2025-10-01,10,Ekim,16.3,10,22.7
+Kansas,Midwest,2025-11-01,11,Kasım,8.6,1.3,15.9
+Kansas,Midwest,2025-12-01,12,Aralık,3.4,-3.9,10.8
+Kentucky,South,2025-01-01,1,Ocak,-1.8,-7,3.4
+Kentucky,South,2025-02-01,2,Şubat,3.8,-2.1,9.7
+Kentucky,South,2025-03-01,3,Mart,10.6,3.2,17.9
+Kentucky,South,2025-04-01,4,Nisan,14.9,8.3,21.4
+Kentucky,South,2025-05-01,5,Mayıs,17.9,12.6,23.2
+Kentucky,South,2025-06-01,6,Haziran,24,18.3,29.7
+Kentucky,South,2025-07-01,7,Temmuz,26.6,21.1,32
+Kentucky,South,2025-08-01,8,Ağustos,23.6,17.3,29.8
+Kentucky,South,2025-09-01,9,Eylül,21.2,14.1,28.4
+Kentucky,South,2025-10-01,10,Ekim,15.2,8.8,21.7
+Kentucky,South,2025-11-01,11,Kasım,8.6,2.7,14.4
+Kentucky,South,2025-12-01,12,Aralık,3.4,-1.4,8.2
+Louisiana,South,2025-01-01,1,Ocak,7.6,1.8,13.3
+Louisiana,South,2025-02-01,2,Şubat,13.3,7.6,18.9
+Louisiana,South,2025-03-01,3,Mart,17.3,10.7,23.9
+Louisiana,South,2025-04-01,4,Nisan,21.5,15.9,27.1
+Louisiana,South,2025-05-01,5,Mayıs,23.7,18.7,28.7
+Louisiana,South,2025-06-01,6,Haziran,27.3,22.3,32.4
+Louisiana,South,2025-07-01,7,Temmuz,28.6,23.3,33.9
+Louisiana,South,2025-08-01,8,Ağustos,28,22.5,33.5
+Louisiana,South,2025-09-01,9,Eylül,26,19.7,32.4
+Louisiana,South,2025-10-01,10,Ekim,21.7,15.1,28.3
+Louisiana,South,2025-11-01,11,Kasım,16.7,10,23.3
+Louisiana,South,2025-12-01,12,Aralık,12.1,6.4,17.8
+Maine,Northeast,2025-01-01,1,Ocak,-8.8,-13.3,-4.3
+Maine,Northeast,2025-02-01,2,Şubat,-8.8,-14.3,-3.3
+Maine,Northeast,2025-03-01,3,Mart,-0.9,-6.6,4.7
+Maine,Northeast,2025-04-01,4,Nisan,4.6,-0.6,9.8
+Maine,Northeast,2025-05-01,5,Mayıs,11.3,5.7,16.9
+Maine,Northeast,2025-06-01,6,Haziran,16.5,10.3,22.7
+Maine,Northeast,2025-07-01,7,Temmuz,20.1,14.1,26.1
+Maine,Northeast,2025-08-01,8,Ağustos,18.2,10.8,25.7
+Maine,Northeast,2025-09-01,9,Eylül,14.4,7.3,21.6
+Maine,Northeast,2025-10-01,10,Ekim,9.2,3.4,14.9
+Maine,Northeast,2025-11-01,11,Kasım,1.1,-2.6,4.7
+Maine,Northeast,2025-12-01,12,Aralık,-8.1,-13.1,-3.1
+Maryland,South,2025-01-01,1,Ocak,-1.6,-6.2,3.1
+Maryland,South,2025-02-01,2,Şubat,2.6,-2.4,7.6
+Maryland,South,2025-03-01,3,Mart,9.6,2.9,16.3
+Maryland,South,2025-04-01,4,Nisan,13.8,7.7,19.8
+Maryland,South,2025-05-01,5,Mayıs,18.2,12.9,23.3
+Maryland,South,2025-06-01,6,Haziran,23.5,18,29
+Maryland,South,2025-07-01,7,Temmuz,26.4,21.2,31.7
+Maryland,South,2025-08-01,8,Ağustos,22.1,16.5,27.6
+Maryland,South,2025-09-01,9,Eylül,20.5,14.9,26
+Maryland,South,2025-10-01,10,Ekim,13.9,8.1,19.8
+Maryland,South,2025-11-01,11,Kasım,7.9,2.3,13.6
+Maryland,South,2025-12-01,12,Aralık,1.3,-3.7,6.3
+Massachusetts,Northeast,2025-01-01,1,Ocak,-4.1,-8.8,0.7
+Massachusetts,Northeast,2025-02-01,2,Şubat,-2.9,-7.6,1.8
+Massachusetts,Northeast,2025-03-01,3,Mart,4.3,-1.4,10.1
+Massachusetts,Northeast,2025-04-01,4,Nisan,8.9,2.8,15.1
+Massachusetts,Northeast,2025-05-01,5,Mayıs,14.6,9.3,19.9
+Massachusetts,Northeast,2025-06-01,6,Haziran,20,14.4,25.7
+Massachusetts,Northeast,2025-07-01,7,Temmuz,23.2,17.3,29.1
+Massachusetts,Northeast,2025-08-01,8,Ağustos,19.8,13,26.6
+Massachusetts,Northeast,2025-09-01,9,Eylül,17.3,10.9,23.7
+Massachusetts,Northeast,2025-10-01,10,Ekim,11.4,5.8,17.1
+Massachusetts,Northeast,2025-11-01,11,Kasım,4.3,-0.5,9.2
+Massachusetts,Northeast,2025-12-01,12,Aralık,-2.7,-7.6,2.3
+Michigan,Midwest,2025-01-01,1,Ocak,-7.3,-11.3,-3.4
+Michigan,Midwest,2025-02-01,2,Şubat,-6.2,-10.6,-1.8
+Michigan,Midwest,2025-03-01,3,Mart,1.9,-4.1,7.9
+Michigan,Midwest,2025-04-01,4,Nisan,6.2,-0.2,12.6
+Michigan,Midwest,2025-05-01,5,Mayıs,12.1,5.7,18.4
+Michigan,Midwest,2025-06-01,6,Haziran,19.1,12.8,25.5
+Michigan,Midwest,2025-07-01,7,Temmuz,21.6,15.3,27.8
+Michigan,Midwest,2025-08-01,8,Ağustos,19.4,13.3,25.7
+Michigan,Midwest,2025-09-01,9,Eylül,16.6,10.1,23.1
+Michigan,Midwest,2025-10-01,10,Ekim,11.1,5,17.3
+Michigan,Midwest,2025-11-01,11,Kasım,2.4,-1.9,6.8
+Michigan,Midwest,2025-12-01,12,Aralık,-5.1,-9.1,-1.2
+Minnesota,Midwest,2025-01-01,1,Ocak,-12.3,-17.7,-6.9
+Minnesota,Midwest,2025-02-01,2,Şubat,-11.7,-17.3,-6
+Minnesota,Midwest,2025-03-01,3,Mart,0.4,-6,6.9
+Minnesota,Midwest,2025-04-01,4,Nisan,5.7,-0.5,11.8
+Minnesota,Midwest,2025-05-01,5,Mayıs,13.9,6.7,21.1
+Minnesota,Midwest,2025-06-01,6,Haziran,18.4,12.2,24.6
+Minnesota,Midwest,2025-07-01,7,Temmuz,21,15.2,26.8
+Minnesota,Midwest,2025-08-01,8,Ağustos,19.5,13.9,25.1
+Minnesota,Midwest,2025-09-01,9,Eylül,16.9,10.9,22.9
+Minnesota,Midwest,2025-10-01,10,Ekim,10.6,4.9,16.3
+Minnesota,Midwest,2025-11-01,11,Kasım,0.9,-3.7,5.6
+Minnesota,Midwest,2025-12-01,12,Aralık,-10.4,-15.9,-4.9
+Mississippi,South,2025-01-01,1,Ocak,4.9,-1.2,11
+Mississippi,South,2025-02-01,2,Şubat,11.3,5,17.5
+Mississippi,South,2025-03-01,3,Mart,15.6,8.4,22.8
+Mississippi,South,2025-04-01,4,Nisan,20.1,13.6,26.7
+Mississippi,South,2025-05-01,5,Mayıs,22.6,17.2,27.9
+Mississippi,South,2025-06-01,6,Haziran,26.6,21.1,32.1
+Mississippi,South,2025-07-01,7,Temmuz,28.4,22.8,33.9
+Mississippi,South,2025-08-01,8,Ağustos,26.9,21,32.8
+Mississippi,South,2025-09-01,9,Eylül,25.1,18.2,31.9
+Mississippi,South,2025-10-01,10,Ekim,19.8,13,26.6
+Mississippi,South,2025-11-01,11,Kasım,14.4,7.6,21.3
+Mississippi,South,2025-12-01,12,Aralık,9.6,4,15.3
+Missouri,Midwest,2025-01-01,1,Ocak,-2.9,-8.3,2.5
+Missouri,Midwest,2025-02-01,2,Şubat,0,-5.5,5.6
+Missouri,Midwest,2025-03-01,3,Mart,10.8,3.1,18.5
+Missouri,Midwest,2025-04-01,4,Nisan,14,7.9,20.2
+Missouri,Midwest,2025-05-01,5,Mayıs,17.3,11.4,23.2
+Missouri,Midwest,2025-06-01,6,Haziran,23.8,18.4,29.3
+Missouri,Midwest,2025-07-01,7,Temmuz,26.4,20.9,31.8
+Missouri,Midwest,2025-08-01,8,Ağustos,23.8,17.4,30.3
+Missouri,Midwest,2025-09-01,9,Eylül,21.7,14.8,28.7
+Missouri,Midwest,2025-10-01,10,Ekim,16.5,10.4,22.6
+Missouri,Midwest,2025-11-01,11,Kasım,8.8,2.8,14.8
+Missouri,Midwest,2025-12-01,12,Aralık,2.4,-3.5,8.3
+Montana,West,2025-01-01,1,Ocak,-7.3,-12.3,-2.3
+Montana,West,2025-02-01,2,Şubat,-10.6,-16,-5.1
+Montana,West,2025-03-01,3,Mart,2.8,-3.5,9
+Montana,West,2025-04-01,4,Nisan,5.4,-1.8,12.8
+Montana,West,2025-05-01,5,Mayıs,11.8,4.3,19.3
+Montana,West,2025-06-01,6,Haziran,15.7,7.8,23.5
+Montana,West,2025-07-01,7,Temmuz,19.4,11.2,27.6
+Montana,West,2025-08-01,8,Ağustos,19,10.9,27.2
+Montana,West,2025-09-01,9,Eylül,16.1,7.4,24.8
+Montana,West,2025-10-01,10,Ekim,6.8,0.2,13.3
+Montana,West,2025-11-01,11,Kasım,1.9,-3.8,7.7
+Montana,West,2025-12-01,12,Aralık,-2.6,-7.9,2.8
+Nebraska,Midwest,2025-01-01,1,Ocak,-5.6,-12,0.9
+Nebraska,Midwest,2025-02-01,2,Şubat,-5.4,-12.3,1.5
+Nebraska,Midwest,2025-03-01,3,Mart,6.8,-1.7,15.2
+Nebraska,Midwest,2025-04-01,4,Nisan,9.7,1.8,17.6
+Nebraska,Midwest,2025-05-01,5,Mayıs,15,7.6,22.3
+Nebraska,Midwest,2025-06-01,6,Haziran,21.6,14.3,28.8
+Nebraska,Midwest,2025-07-01,7,Temmuz,23.8,16.9,30.7
+Nebraska,Midwest,2025-08-01,8,Ağustos,22.6,16.2,28.9
+Nebraska,Midwest,2025-09-01,9,Eylül,18.9,11.6,26.3
+Nebraska,Midwest,2025-10-01,10,Ekim,12.9,5.9,20
+Nebraska,Midwest,2025-11-01,11,Kasım,5.3,-2.1,12.7
+Nebraska,Midwest,2025-12-01,12,Aralık,0.9,-6.4,8.3
+Nevada,West,2025-01-01,1,Ocak,-0.4,-7.1,6.3
+Nevada,West,2025-02-01,2,Şubat,3.4,-3.3,10.2
+Nevada,West,2025-03-01,3,Mart,5.4,-1.2,12.1
+Nevada,West,2025-04-01,4,Nisan,9.4,1.4,17.3
+Nevada,West,2025-05-01,5,Mayıs,15,6.8,23.1
+Nevada,West,2025-06-01,6,Haziran,20.4,11.2,29.6
+Nevada,West,2025-07-01,7,Temmuz,23.1,13.9,32.2
+Nevada,West,2025-08-01,8,Ağustos,22.7,13.9,31.5
+Nevada,West,2025-09-01,9,Eylül,18.4,10.3,26.6
+Nevada,West,2025-10-01,10,Ekim,10.8,3.4,18.2
+Nevada,West,2025-11-01,11,Kasım,7.9,1.2,14.6
+Nevada,West,2025-12-01,12,Aralık,5.1,-1.3,11.4
+New Hampshire,Northeast,2025-01-01,1,Ocak,-7.6,-12.4,-2.8
+New Hampshire,Northeast,2025-02-01,2,Şubat,-7.1,-12.6,-1.6
+New Hampshire,Northeast,2025-03-01,3,Mart,1,-4.9,6.9
+New Hampshire,Northeast,2025-04-01,4,Nisan,6.4,0.1,12.7
+New Hampshire,Northeast,2025-05-01,5,Mayıs,12.6,7.1,18.1
+New Hampshire,Northeast,2025-06-01,6,Haziran,17.9,11.7,24.1
+New Hampshire,Northeast,2025-07-01,7,Temmuz,21.3,14.8,27.7
+New Hampshire,Northeast,2025-08-01,8,Ağustos,18.6,11.1,26.1
+New Hampshire,Northeast,2025-09-01,9,Eylül,15.4,8,22.9
+New Hampshire,Northeast,2025-10-01,10,Ekim,9.4,3.1,15.8
+New Hampshire,Northeast,2025-11-01,11,Kasım,1.6,-2.5,5.7
+New Hampshire,Northeast,2025-12-01,12,Aralık,-6.4,-11.7,-1.1
+New Jersey,Northeast,2025-01-01,1,Ocak,-2,-6.4,2.4
+New Jersey,Northeast,2025-02-01,2,Şubat,1,-3.7,5.6
+New Jersey,Northeast,2025-03-01,3,Mart,7.7,1.3,14.1
+New Jersey,Northeast,2025-04-01,4,Nisan,11.9,5.7,18
+New Jersey,Northeast,2025-05-01,5,Mayıs,16.7,11.3,21.9
+New Jersey,Northeast,2025-06-01,6,Haziran,22.2,16.8,27.5
+New Jersey,Northeast,2025-07-01,7,Temmuz,25.7,20.2,31.1
+New Jersey,Northeast,2025-08-01,8,Ağustos,21.6,15.4,27.7
+New Jersey,Northeast,2025-09-01,9,Eylül,20,14.3,25.7
+New Jersey,Northeast,2025-10-01,10,Ekim,13.3,7.4,19.3
+New Jersey,Northeast,2025-11-01,11,Kasım,7.1,1.9,12.3
+New Jersey,Northeast,2025-12-01,12,Aralık,-0.1,-4.9,4.7
+New Mexico,West,2025-01-01,1,Ocak,-0.8,-8.9,7.3
+New Mexico,West,2025-02-01,2,Şubat,6.3,-2.9,15.5
+New Mexico,West,2025-03-01,3,Mart,8.6,-0.4,17.6
+New Mexico,West,2025-04-01,4,Nisan,12.1,3.1,21.1
+New Mexico,West,2025-05-01,5,Mayıs,15.9,7.1,24.6
+New Mexico,West,2025-06-01,6,Haziran,22.4,13.8,31.1
+New Mexico,West,2025-07-01,7,Temmuz,23.2,15.3,31.1
+New Mexico,West,2025-08-01,8,Ağustos,23.6,15.4,31.8
+New Mexico,West,2025-09-01,9,Eylül,19.2,11.6,26.9
+New Mexico,West,2025-10-01,10,Ekim,14.8,6.7,22.8
+New Mexico,West,2025-11-01,11,Kasım,9.4,0.8,17.9
+New Mexico,West,2025-12-01,12,Aralık,6.5,-2.2,15.1
+New York,Northeast,2025-01-01,1,Ocak,-6.6,-10.6,-2.6
+New York,Northeast,2025-02-01,2,Şubat,-5.3,-9.9,-0.7
+New York,Northeast,2025-03-01,3,Mart,2.8,-3.5,9.1
+New York,Northeast,2025-04-01,4,Nisan,7.3,0.8,13.8
+New York,Northeast,2025-05-01,5,Mayıs,12.9,7.8,18
+New York,Northeast,2025-06-01,6,Haziran,19.2,13.6,24.9
+New York,Northeast,2025-07-01,7,Temmuz,22.2,16.1,28.3
+New York,Northeast,2025-08-01,8,Ağustos,18.9,12.3,25.6
+New York,Northeast,2025-09-01,9,Eylül,16.3,9.5,23.1
+New York,Northeast,2025-10-01,10,Ekim,10,3.8,16.2
+New York,Northeast,2025-11-01,11,Kasım,2.4,-1.7,6.5
+New York,Northeast,2025-12-01,12,Aralık,-5.1,-10.1,-0.2
+North Carolina,South,2025-01-01,1,Ocak,1.9,-4,7.8
+North Carolina,South,2025-02-01,2,Şubat,7.7,1.3,14
+North Carolina,South,2025-03-01,3,Mart,12.2,4.8,19.6
+North Carolina,South,2025-04-01,4,Nisan,17.2,10.8,23.6
+North Carolina,South,2025-05-01,5,Mayıs,19.8,14.2,25.4
+North Carolina,South,2025-06-01,6,Haziran,24.8,19.1,30.4
+North Carolina,South,2025-07-01,7,Temmuz,26.8,21.6,32.2
+North Carolina,South,2025-08-01,8,Ağustos,23.2,18.4,27.9
+North Carolina,South,2025-09-01,9,Eylül,21.1,15.4,26.8
+North Carolina,South,2025-10-01,10,Ekim,15.3,9.4,21.1
+North Carolina,South,2025-11-01,11,Kasım,10.7,3.7,17.8
+North Carolina,South,2025-12-01,12,Aralık,5.4,-0.7,11.6
+North Dakota,Midwest,2025-01-01,1,Ocak,-12.3,-17.6,-7
+North Dakota,Midwest,2025-02-01,2,Şubat,-14.8,-20.2,-9.4
+North Dakota,Midwest,2025-03-01,3,Mart,0.2,-6.3,6.7
+North Dakota,Midwest,2025-04-01,4,Nisan,5.6,-1.4,12.6
+North Dakota,Midwest,2025-05-01,5,Mayıs,13.4,6,20.9
+North Dakota,Midwest,2025-06-01,6,Haziran,17.8,11.1,24.4
+North Dakota,Midwest,2025-07-01,7,Temmuz,20.6,13.9,27.2
+North Dakota,Midwest,2025-08-01,8,Ağustos,19.7,13.1,26.3
+North Dakota,Midwest,2025-09-01,9,Eylül,16.8,9.8,23.8
+North Dakota,Midwest,2025-10-01,10,Ekim,9.4,3,15.7
+North Dakota,Midwest,2025-11-01,11,Kasım,0.3,-5.1,5.7
+North Dakota,Midwest,2025-12-01,12,Aralık,-10,-15.9,-4
+Ohio,Midwest,2025-01-01,1,Ocak,-5.4,-9.7,-1.1
+Ohio,Midwest,2025-02-01,2,Şubat,-0.9,-5.3,3.5
+Ohio,Midwest,2025-03-01,3,Mart,7.5,0.8,14.2
+Ohio,Midwest,2025-04-01,4,Nisan,11.2,4.8,17.7
+Ohio,Midwest,2025-05-01,5,Mayıs,15.2,9.7,20.6
+Ohio,Midwest,2025-06-01,6,Haziran,22.5,16.7,28.3
+Ohio,Midwest,2025-07-01,7,Temmuz,24.7,19.2,30.2
+Ohio,Midwest,2025-08-01,8,Ağustos,21.3,15.2,27.6
+Ohio,Midwest,2025-09-01,9,Eylül,19.2,11.7,26.8
+Ohio,Midwest,2025-10-01,10,Ekim,12.9,6.4,19.4
+Ohio,Midwest,2025-11-01,11,Kasım,5.2,0.2,10.2
+Ohio,Midwest,2025-12-01,12,Aralık,-1.3,-5.9,3.4
+Oklahoma,South,2025-01-01,1,Ocak,1.1,-5.5,7.7
+Oklahoma,South,2025-02-01,2,Şubat,3.9,-3.2,10.9
+Oklahoma,South,2025-03-01,3,Mart,13.5,5.3,21.7
+Oklahoma,South,2025-04-01,4,Nisan,16.4,9.8,23.1
+Oklahoma,South,2025-05-01,5,Mayıs,19.5,13,26
+Oklahoma,South,2025-06-01,6,Haziran,25.4,19.6,31.4
+Oklahoma,South,2025-07-01,7,Temmuz,27.8,21.8,33.8
+Oklahoma,South,2025-08-01,8,Ağustos,26.5,20.4,32.6
+Oklahoma,South,2025-09-01,9,Eylül,23.4,16.6,30.2
+Oklahoma,South,2025-10-01,10,Ekim,19.1,12.3,25.8
+Oklahoma,South,2025-11-01,11,Kasım,12.6,5.3,19.9
+Oklahoma,South,2025-12-01,12,Aralık,7.1,-0.1,14.3
+Oregon,West,2025-01-01,1,Ocak,0.7,-4.5,5.8
+Oregon,West,2025-02-01,2,Şubat,0.3,-4.4,4.9
+Oregon,West,2025-03-01,3,Mart,4.8,-0.3,9.9
+Oregon,West,2025-04-01,4,Nisan,8.1,0.9,15.2
+Oregon,West,2025-05-01,5,Mayıs,11.8,4.3,19.2
+Oregon,West,2025-06-01,6,Haziran,16.3,8,24.7
+Oregon,West,2025-07-01,7,Temmuz,20.2,11.4,28.9
+Oregon,West,2025-08-01,8,Ağustos,20.1,11.8,28.4
+Oregon,West,2025-09-01,9,Eylül,17.1,9.1,25
+Oregon,West,2025-10-01,10,Ekim,8.4,2.1,14.7
+Oregon,West,2025-11-01,11,Kasım,6.3,1.6,11
+Oregon,West,2025-12-01,12,Aralık,4.2,0.2,8.3
+Pennsylvania,Northeast,2025-01-01,1,Ocak,-5.4,-9.7,-1.2
+Pennsylvania,Northeast,2025-02-01,2,Şubat,-1.9,-6.2,2.4
+Pennsylvania,Northeast,2025-03-01,3,Mart,5.8,-1.1,12.7
+Pennsylvania,Northeast,2025-04-01,4,Nisan,10.1,3.6,16.6
+Pennsylvania,Northeast,2025-05-01,5,Mayıs,14.5,8.9,20
+Pennsylvania,Northeast,2025-06-01,6,Haziran,20.6,14.8,26.4
+Pennsylvania,Northeast,2025-07-01,7,Temmuz,23.6,17.7,29.5
+Pennsylvania,Northeast,2025-08-01,8,Ağustos,19.7,13,26.3
+Pennsylvania,Northeast,2025-09-01,9,Eylül,17.9,10.9,24.8
+Pennsylvania,Northeast,2025-10-01,10,Ekim,11,4.4,17.6
+Pennsylvania,Northeast,2025-11-01,11,Kasım,4.4,-0.4,9.2
+Pennsylvania,Northeast,2025-12-01,12,Aralık,-2.7,-7.4,2.1
+Rhode Island,Northeast,2025-01-01,1,Ocak,-2.5,-7.1,2.1
+Rhode Island,Northeast,2025-02-01,2,Şubat,-1.1,-5.4,3.2
+Rhode Island,Northeast,2025-03-01,3,Mart,5.7,0.1,11.2
+Rhode Island,Northeast,2025-04-01,4,Nisan,9.9,4.4,15.3
+Rhode Island,Northeast,2025-05-01,5,Mayıs,15,10.1,19.9
+Rhode Island,Northeast,2025-06-01,6,Haziran,20.6,15.4,25.8
+Rhode Island,Northeast,2025-07-01,7,Temmuz,23.7,18.6,28.8
+Rhode Island,Northeast,2025-08-01,8,Ağustos,20.1,13.9,26.3
+Rhode Island,Northeast,2025-09-01,9,Eylül,18.2,12.7,23.7
+Rhode Island,Northeast,2025-10-01,10,Ekim,12.4,7.3,17.4
+Rhode Island,Northeast,2025-11-01,11,Kasım,5.6,0.7,10.5
+Rhode Island,Northeast,2025-12-01,12,Aralık,-0.8,-5.6,3.9
+South Carolina,South,2025-01-01,1,Ocak,4.6,-2.1,11.1
+South Carolina,South,2025-02-01,2,Şubat,10.9,4,17.8
+South Carolina,South,2025-03-01,3,Mart,14.1,6.3,21.8
+South Carolina,South,2025-04-01,4,Nisan,19.1,12.4,25.8
+South Carolina,South,2025-05-01,5,Mayıs,21.7,16,27.4
+South Carolina,South,2025-06-01,6,Haziran,26.1,20.4,31.9
+South Carolina,South,2025-07-01,7,Temmuz,28.4,22.7,34.1
+South Carolina,South,2025-08-01,8,Ağustos,24.8,20.3,29.3
+South Carolina,South,2025-09-01,9,Eylül,22.9,16.6,29.2
+South Carolina,South,2025-10-01,10,Ekim,17.1,11.4,22.8
+South Carolina,South,2025-11-01,11,Kasım,13.1,5.4,20.8
+South Carolina,South,2025-12-01,12,Aralık,8.2,1.9,14.6
+South Dakota,Midwest,2025-01-01,1,Ocak,-8.7,-14.5,-2.8
+South Dakota,Midwest,2025-02-01,2,Şubat,-9.6,-16.2,-2.9
+South Dakota,Midwest,2025-03-01,3,Mart,4,-3.9,12
+South Dakota,Midwest,2025-04-01,4,Nisan,7.6,0.2,14.9
+South Dakota,Midwest,2025-05-01,5,Mayıs,13.9,7,20.8
+South Dakota,Midwest,2025-06-01,6,Haziran,19.6,12.4,26.8
+South Dakota,Midwest,2025-07-01,7,Temmuz,22.7,15.8,29.6
+South Dakota,Midwest,2025-08-01,8,Ağustos,21.7,14.9,28.4
+South Dakota,Midwest,2025-09-01,9,Eylül,18.2,10.9,25.4
+South Dakota,Midwest,2025-10-01,10,Ekim,11.3,4.4,18.2
+South Dakota,Midwest,2025-11-01,11,Kasım,2.9,-3.2,9.2
+South Dakota,Midwest,2025-12-01,12,Aralık,-3.7,-10.1,2.7
+Tennessee,South,2025-01-01,1,Ocak,0.4,-5.1,5.8
+Tennessee,South,2025-02-01,2,Şubat,6.2,0.2,12.2
+Tennessee,South,2025-03-01,3,Mart,11.7,4.4,19.1
+Tennessee,South,2025-04-01,4,Nisan,16.7,10.2,23.2
+Tennessee,South,2025-05-01,5,Mayıs,19.1,14.1,24.1
+Tennessee,South,2025-06-01,6,Haziran,24.4,18.8,30.1
+Tennessee,South,2025-07-01,7,Temmuz,26.9,21.4,32.4
+Tennessee,South,2025-08-01,8,Ağustos,24.2,18.2,30.2
+Tennessee,South,2025-09-01,9,Eylül,21.9,15.3,28.6
+Tennessee,South,2025-10-01,10,Ekim,16.2,9.8,22.6
+Tennessee,South,2025-11-01,11,Kasım,10.4,4.1,16.8
+Tennessee,South,2025-12-01,12,Aralık,5.3,0.1,10.5
+Texas,South,2025-01-01,1,Ocak,6,-0.5,12.4
+Texas,South,2025-02-01,2,Şubat,10.9,3.5,18.4
+Texas,South,2025-03-01,3,Mart,17.2,9.1,25.4
+Texas,South,2025-04-01,4,Nisan,20.4,13.5,27.3
+Texas,South,2025-05-01,5,Mayıs,23.4,16.7,30.2
+Texas,South,2025-06-01,6,Haziran,27.4,21.4,33.5
+Texas,South,2025-07-01,7,Temmuz,27.9,21.9,33.8
+Texas,South,2025-08-01,8,Ağustos,28.6,21.8,35.2
+Texas,South,2025-09-01,9,Eylül,25.6,18.7,32.5
+Texas,South,2025-10-01,10,Ekim,22,14.4,29.5
+Texas,South,2025-11-01,11,Kasım,16.8,9.1,24.4
+Texas,South,2025-12-01,12,Aralık,12.1,4.8,19.4
+Utah,West,2025-01-01,1,Ocak,-3.6,-9.9,2.8
+Utah,West,2025-02-01,2,Şubat,2.1,-4.5,8.7
+Utah,West,2025-03-01,3,Mart,5.1,-1.7,11.8
+Utah,West,2025-04-01,4,Nisan,8.7,1,16.4
+Utah,West,2025-05-01,5,Mayıs,14.4,6.6,22.2
+Utah,West,2025-06-01,6,Haziran,20.8,12,29.5
+Utah,West,2025-07-01,7,Temmuz,23.4,14.9,31.9
+Utah,West,2025-08-01,8,Ağustos,22.6,14.4,30.8
+Utah,West,2025-09-01,9,Eylül,17.9,10.1,25.6
+Utah,West,2025-10-01,10,Ekim,10.4,3.4,17.4
+Utah,West,2025-11-01,11,Kasım,6.8,0.3,13.2
+Utah,West,2025-12-01,12,Aralık,3.4,-2.6,9.4
+Vermont,Northeast,2025-01-01,1,Ocak,-8.2,-12.8,-3.7
+Vermont,Northeast,2025-02-01,2,Şubat,-7.8,-13.3,-2.2
+Vermont,Northeast,2025-03-01,3,Mart,0.8,-5.3,6.9
+Vermont,Northeast,2025-04-01,4,Nisan,5.9,-0.6,12.4
+Vermont,Northeast,2025-05-01,5,Mayıs,12.2,6.8,17.5
+Vermont,Northeast,2025-06-01,6,Haziran,18,11.7,24.3
+Vermont,Northeast,2025-07-01,7,Temmuz,20.8,14.4,27.2
+Vermont,Northeast,2025-08-01,8,Ağustos,18.2,10.7,25.6
+Vermont,Northeast,2025-09-01,9,Eylül,15.1,7.6,22.6
+Vermont,Northeast,2025-10-01,10,Ekim,9.1,2.7,15.4
+Vermont,Northeast,2025-11-01,11,Kasım,1,-2.9,4.9
+Vermont,Northeast,2025-12-01,12,Aralık,-7.3,-12.8,-1.9
+Virginia,South,2025-01-01,1,Ocak,-0.7,-6.2,4.8
+Virginia,South,2025-02-01,2,Şubat,4.5,-1.2,10.2
+Virginia,South,2025-03-01,3,Mart,10.3,2.9,17.8
+Virginia,South,2025-04-01,4,Nisan,15.1,8.2,22
+Virginia,South,2025-05-01,5,Mayıs,17.9,12.2,23.7
+Virginia,South,2025-06-01,6,Haziran,23.5,17.4,29.6
+Virginia,South,2025-07-01,7,Temmuz,25.8,20.3,31.3
+Virginia,South,2025-08-01,8,Ağustos,21.8,16.5,27.2
+Virginia,South,2025-09-01,9,Eylül,19.8,13.8,25.9
+Virginia,South,2025-10-01,10,Ekim,13.8,7.4,20.1
+Virginia,South,2025-11-01,11,Kasım,8.6,2.1,15.1
+Virginia,South,2025-12-01,12,Aralık,2.7,-2.8,8.3
+Washington,West,2025-01-01,1,Ocak,-0.6,-4.3,3.2
+Washington,West,2025-02-01,2,Şubat,-0.9,-4.7,2.8
+Washington,West,2025-03-01,3,Mart,5.2,0.6,9.9
+Washington,West,2025-04-01,4,Nisan,8.4,1.9,14.9
+Washington,West,2025-05-01,5,Mayıs,11.8,5,18.6
+Washington,West,2025-06-01,6,Haziran,16.3,9.1,23.4
+Washington,West,2025-07-01,7,Temmuz,19.8,12.3,27.3
+Washington,West,2025-08-01,8,Ağustos,20.1,13.1,27.2
+Washington,West,2025-09-01,9,Eylül,17.6,10.8,24.4
+Washington,West,2025-10-01,10,Ekim,8.2,3,13.4
+Washington,West,2025-11-01,11,Kasım,5,1.8,8.2
+Washington,West,2025-12-01,12,Aralık,3.1,0.1,6
+West Virginia,South,2025-01-01,1,Ocak,-4.3,-9.5,0.9
+West Virginia,South,2025-02-01,2,Şubat,2.1,-3.4,7.6
+West Virginia,South,2025-03-01,3,Mart,8.3,0.6,16
+West Virginia,South,2025-04-01,4,Nisan,12.7,5.7,19.7
+West Virginia,South,2025-05-01,5,Mayıs,15.8,9.7,22
+West Virginia,South,2025-06-01,6,Haziran,21.9,15.4,28.3
+West Virginia,South,2025-07-01,7,Temmuz,24.5,18.8,30.3
+West Virginia,South,2025-08-01,8,Ağustos,21.2,14.9,27.5
+West Virginia,South,2025-09-01,9,Eylül,18.7,11.6,25.8
+West Virginia,South,2025-10-01,10,Ekim,12.3,5.3,19.4
+West Virginia,South,2025-11-01,11,Kasım,6.2,0.4,12.1
+West Virginia,South,2025-12-01,12,Aralık,1,-4.2,6.1
+Wisconsin,Midwest,2025-01-01,1,Ocak,-9.8,-15.1,-4.6
+Wisconsin,Midwest,2025-02-01,2,Şubat,-8.6,-14.1,-3.1
+Wisconsin,Midwest,2025-03-01,3,Mart,1.9,-4.4,8.2
+Wisconsin,Midwest,2025-04-01,4,Nisan,6.1,-0.2,12.3
+Wisconsin,Midwest,2025-05-01,5,Mayıs,12.8,5.9,19.6
+Wisconsin,Midwest,2025-06-01,6,Haziran,19.1,13.3,24.9
+Wisconsin,Midwest,2025-07-01,7,Temmuz,21.7,15.9,27.6
+Wisconsin,Midwest,2025-08-01,8,Ağustos,19.2,13.5,24.9
+Wisconsin,Midwest,2025-09-01,9,Eylül,16.8,10.7,22.9
+Wisconsin,Midwest,2025-10-01,10,Ekim,10.9,4.9,17.1
+Wisconsin,Midwest,2025-11-01,11,Kasım,1.7,-3.2,6.7
+Wisconsin,Midwest,2025-12-01,12,Aralık,-7.9,-12.8,-3.1
+Wyoming,West,2025-01-01,1,Ocak,-8.8,-15.1,-2.4
+Wyoming,West,2025-02-01,2,Şubat,-5.6,-11.9,0.7
+Wyoming,West,2025-03-01,3,Mart,1.6,-5.3,8.4
+Wyoming,West,2025-04-01,4,Nisan,4.3,-3.4,12
+Wyoming,West,2025-05-01,5,Mayıs,10.3,2.7,17.9
+Wyoming,West,2025-06-01,6,Haziran,16,7.2,24.8
+Wyoming,West,2025-07-01,7,Temmuz,19.8,10.8,28.8
+Wyoming,West,2025-08-01,8,Ağustos,18.7,9.9,27.4
+Wyoming,West,2025-09-01,9,Eylül,14.5,6.1,22.9
+Wyoming,West,2025-10-01,10,Ekim,6.9,-0.3,14.1
+Wyoming,West,2025-11-01,11,Kasım,2.8,-4,9.6
+Wyoming,West,2025-12-01,12,Aralık,-0.2,-6.1,5.8
